@@ -1,1 +1,2 @@
 * [p](https://docs.google.com/spreadsheets/d/1m8cF3DIZeTR0q4XD0bWX_mWLc3yTaOjf13dAgCQWMrE/edit#gid=1791872708)rice
+* [EA](https://docs.google.com/spreadsheets/d/1RywCuEetupZw154di57yMBzjMFLLebnrF_N1MXgHDU4/edit#gid=16069398)01-01조립리스트
