@@ -6,5 +6,5 @@
 * [주요](https://docs.google.com/spreadsheets/d/1ILSE5xMNL-t_rUU_ajY_DZpHweFAXJqc1Hk004VIyA4/edit#gid=0)명령어
 * [to](https://docs.google.com/document/d/17015-hzVGgWkasv14tVf4qe7oBZd-vE3xaSpTAxgiyE/edit)day
 * [lottery](https://m.dhlottery.co.kr/qr.do?method=winQr&v=1003m011020313445m020818263944m031119273743m041215333842q0103064143451975827810)복권
-* [평리](https://drive.google.com/drive/folders/17YQBMZTfpLFWpglZaFxyeSBu3CIBe_4Y)성암공파
+* [평리성암공파](https://docs.google.com/document/d/1F57Eh1p8Bq5hQLFsWvZOkLc-V5BgdJpPrtu7Rm6_U7g/edit)
 * [세금](https://docs.google.com/spreadsheets/d/131WlvOiYlI9mjubZWzr7BfwoHxwhbtzE/edit#gid=13414229)계산서
