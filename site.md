@@ -38,7 +38,7 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [야놀자](https://www.yanolja.com/)
-* [예방접종 사전예약 시스템](https://teknitcoltd.wordpress.com/)
+* [예방접종 사전예약 시스템](https://ncvr2.kdca.go.kr/)
 * [옥션](http://www.auction.co.kr/)
 * [인터넷 등기소](http://www.iros.go.kr/)
 * [자동차 검사 예약](https://www.cyberts.kr/)
