@@ -7,7 +7,7 @@
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecoecrg-youtube](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)
+* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)
 * [ecount](https://www.ecount.com/kr/)
 * [농협은행](https://banking.nonghyup.com/)
