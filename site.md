@@ -70,4 +70,4 @@
 * [yahoo](https://www.yahoo.com/)
 * [youtube](https://www.youtube.com/)
 * [zum](https://www.zum.com/)
-* [lottery](https://m.dhlottery.co.kr/qr.do?method=winQr&v=1003m011020313445m020818263944m031119273743m041215333842q0103064143451975827810)복권
+
