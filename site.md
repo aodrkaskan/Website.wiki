@@ -10,7 +10,7 @@
 * [ecoecrg-youtube](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)
 * [ecount](https://www.ecount.com/kr/)
-* [농협bank](https://banking.nonghyup.com/)
+* [농협은행](https://banking.nonghyup.com/)
 * [다나와](http://www.danawa.com/)
 * [모바일-운전면허](https://www.safedriving.or.kr/)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
@@ -27,12 +27,12 @@
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* [ikea](https://www.ikea.com/kr/ko/)
+* [samsunglife](https://www.samsunglife.com/)
+* [신한은행](https://www.shinhan.com/)
+* [실시간 TV](http://tv.hobbang.net/)
+* [포항 행복수산](https://susanchon.com/home/root/index.php)
+* [한국부동산감정원](https://www.reb.or.kr/reb/)
+* [한국생산성본부](https://license.kpc.or.kr/kpc/qualfAthrz/index.do)
+* [한국의 산하](http://www.koreasanha.net/)
 * [lottery](https://m.dhlottery.co.kr/qr.do?method=winQr&v=1003m011020313445m020818263944m031119273743m041215333842q0103064143451975827810)복권
