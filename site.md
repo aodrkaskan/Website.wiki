@@ -55,9 +55,19 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea 구석 구석](https://korean.visitkorea.or.kr/)
 * [lghello-mobile](https://direct.lghellovision.net/)
-* [lghello-vision](https://direct.lghellovision.net/)
-
-
-
-* 
+* [lotto](https://www.lotto.co.kr/)
+* [melon](https://www.melon.com/)
+* [msn](https://www.msn.com/ko-kr/)
+* [nate](https://www.nate.com/)
+* [naver](https://www.naver.com/)
+* [rosa0189](https://blog.naver.com/rosa0189)
+* [samchully](https://www.samchully.co.kr/main.do)
+* [sgdigital](http://www.sgdigital.kr/)
+* [shimaseiki](https://www.shimaseiki.co.jp/)
+* [shinhancard](https://www.shinhancard.com/)
+* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
+* [twitter](https://twitter.com/)
+* [yahoo](https://www.yahoo.com/)
+* [youtube](https://www.youtube.com/)
+* [zum](https://www.zum.com/)
 * [lottery](https://m.dhlottery.co.kr/qr.do?method=winQr&v=1003m011020313445m020818263944m031119273743m041215333842q0103064143451975827810)복권
