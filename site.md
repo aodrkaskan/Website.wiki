@@ -29,7 +29,7 @@
 * [google](https://www.google.co.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [samsunglife](https://www.samsunglife.com/)
-* [소유](https://sou.place/)
+* [소유](https://sou.place/)Lucent Block
 * [신한은행](https://www.shinhan.com/)
 * [실시간 TV](http://tv.hobbang.net/)
 * [포항 행복수산](https://susanchon.com/home/root/index.php)
