@@ -46,7 +46,7 @@
 * [자격의](http://www.q-net.or.kr/)모든 것
 * [전자](https://efamily.scourt.go.kr/)가족 관계 등록 시스템
 * [정부24](https://www.gov.kr/)
-* [주식회사 48GO](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)
+* [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)
 * [kakaobank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
