@@ -7,8 +7,8 @@
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)
-* [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)
+* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
+* [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)-photos
 * [ecount](https://www.ecount.com/kr/)
 * [농협은행](https://banking.nonghyup.com/)
 * [다나와](http://www.danawa.com/)
@@ -39,12 +39,12 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [야놀자](https://www.yanolja.com/)
-* [예방접종 사전예약 시스템](https://ncvr2.kdca.go.kr/)
+* [예방접종](https://ncvr2.kdca.go.kr/)사전 예약 시스템
 * [옥션](http://www.auction.co.kr/)
-* [인터넷 등기소](http://www.iros.go.kr/)
-* [자동차 검사 예약](https://www.cyberts.kr/)
-* [자격의 모든것](http://www.q-net.or.kr/)
-* [전자 가족관계 등록 시스템](https://efamily.scourt.go.kr/)
+* [인터넷](http://www.iros.go.kr/)등기소
+* [자동차](https://www.cyberts.kr/)검사 예약
+* [자격의](http://www.q-net.or.kr/)모든 것
+* [전자](https://efamily.scourt.go.kr/)가족 관계 등록 시스템
 * [정부24](https://www.gov.kr/)
 * [주식회사 48GO](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)
 * [kakao](https://www.kakaocorp.com/)
@@ -66,7 +66,7 @@
 * [sgdigital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhancard](https://www.shinhancard.com/)
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)
+* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
 * [yahoo](https://www.yahoo.com/)
 * [youtube](https://www.youtube.com/)
