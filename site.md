@@ -48,14 +48,14 @@
 * [정부24](https://www.gov.kr/)
 * [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)
-* [kakaobank](https://www.kakaobank.com/)
+* [kakao](https://www.kakaobank.com/)bank
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
-* [korea 구석 구석](https://korean.visitkorea.or.kr/)
-* [lghello-mobile](https://direct.lghellovision.net/)
+* [korea](https://korean.visitkorea.or.kr/)구석 구석
+* [lghello](https://direct.lghellovision.net/)-mobile
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
 * [msn](https://www.msn.com/ko-kr/)
