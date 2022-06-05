@@ -56,7 +56,7 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)구석 구석
 * [lghello](https://direct.lghellovision.net/)-mobile
-* [lotto](https://www.lotto.co.kr/)
+* [lotto](https://https://docs.google.com/spreadsheets/d/1oVq_WhdDRin3pg8ji-vmXyPQOGRqT2NGwfyF_OY_qn4/edit#gid=0)645
 * [melon](https://www.melon.com/)
 * [msn](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
