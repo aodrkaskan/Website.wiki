@@ -12,7 +12,7 @@
 * [ERP](https://www.ecount.com/kr/)171577 YSLEE
 * [농협은행](https://banking.nonghyup.com/)
 * [다나와](http://www.danawa.com/)
-* [모바일](https://www.safedriving.or.kr/)운전 면허증(IC운전 면허증)발급 신청
+* [모바일 운전 면허증](https://www.safedriving.or.kr/)-IC 운전 면허증 발급 신청
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -29,7 +29,7 @@
 * [google](https://www.google.co.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [samsunglife](https://www.samsunglife.com/)
-* [소유](https://sou.place/)(Lucent Block)부동산 거래 플랫폼
+* [소유](https://sou.place/)(Lucent Block)-부동산 거래 플랫폼
 * [신한은행](https://www.shinhan.com/)
 * [실시간 TV](http://tv.hobbang.net/)
 * [포항 행복수산](https://susanchon.com/home/root/index.php)
@@ -39,12 +39,12 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [야놀자](https://www.yanolja.com/)
-* [예방접종](https://ncvr2.kdca.go.kr/)사전 예약 시스템
+* [예방접종](https://ncvr2.kdca.go.kr/)-사전 예약 시스템
 * [옥션](http://www.auction.co.kr/)
 * [인터넷](http://www.iros.go.kr/)등기소
-* [자동차](https://www.cyberts.kr/)검사 예약
+* [자동차](https://www.cyberts.kr/)-검사 예약
 * [자격의](http://www.q-net.or.kr/)모든 것
-* [전자](https://efamily.scourt.go.kr/)가족 관계 등록 시스템
+* [전자 가족](https://efamily.scourt.go.kr/)-관계 등록 시스템
 * [정부24](https://www.gov.kr/)-29일부터 안드로이드앱을 이용해 ‘주민등록증 모바일 확인서비스’
 * [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)
@@ -54,7 +54,7 @@
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
-* [korea](https://korean.visitkorea.or.kr/)구석 구석
+* [korea](https://korean.visitkorea.or.kr/)-구석 구석
 * [lghello](https://direct.lghellovision.net/)-mobile
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
