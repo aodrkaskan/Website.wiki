@@ -45,7 +45,7 @@
 * [자동차](https://www.cyberts.kr/)검사 예약
 * [자격의](http://www.q-net.or.kr/)모든 것
 * [전자](https://efamily.scourt.go.kr/)가족 관계 등록 시스템
-* [정부24](https://www.gov.kr/)
+* [정부24](https://www.gov.kr/)29일부터 안드로이드앱을 이용해 ‘주민등록증 모바일 확인서비스’
 * [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)
 * [kakao](https://www.kakaobank.com/)bank
