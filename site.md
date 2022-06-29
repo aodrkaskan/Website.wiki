@@ -2,7 +2,6 @@
 * [bucheon](http://www.bucheon.go.kr/)
 * [citibank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
-* [dart](https://dart.fss.or.kr/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [dongsung](http://www.dong-sung.co.kr/)
@@ -69,6 +68,5 @@
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
 * [yahoo](https://www.yahoo.com/)
-* [youtube](https://www.youtube.com/)
-* [zum](https://www.zum.com/)
+
 
