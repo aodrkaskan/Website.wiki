@@ -46,7 +46,7 @@
 * [전자 가족](https://efamily.scourt.go.kr/)-관계 등록 시스템
 * [정부24](https://www.gov.kr/)-모바일 주민등록증 이달 12일 정식 운영
 * [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
-* [kakao](https://www.kakaocorp.com/)-서비스-windows-(pc talk)
+* [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao](https://www.kakaobank.com/)bank
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
