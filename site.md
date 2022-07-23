@@ -11,7 +11,7 @@
 * [ERP](https://www.ecount.com/kr/)171577 YSLEE
 * [농협은행](https://banking.nonghyup.com/)
 * [다나와](http://www.danawa.com/)
-* [모바일 신분증](https://www.mobileid.go.kr/mip/hps/main.do)-오는 28일부터 발급하는 모바일 운전면허증
+* [모바일 신분증](https://www.mobileid.go.kr/mip/hps/main.do)-모바일 운전면허증
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -43,7 +43,7 @@
 * [자동차 검사 예약](https://www.cyberts.kr/)
 * [자격의 모든 것](http://www.q-net.or.kr/)
 * [전자 가족](https://efamily.scourt.go.kr/)-관계 등록 시스템
-* [정부24](https://www.gov.kr/)-모바일 주민등록증 이달 12일 정식 운영
+* [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [주식회사](https://drive.google.com/drive/folders/1j46nuPBs1bO-X8sx-dvoVZvPuBE521qz)48GO
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao](https://www.kakaobank.com/)bank
