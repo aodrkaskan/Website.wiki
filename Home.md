@@ -13,7 +13,7 @@
 * [다나와](http://www.danawa.com/)
 * [모바일 신분증](https://www.mobileid.go.kr/mip/hps/main.do)-모바일 운전면허증
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)경주이씨대동보-3권-177page
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [worknet](https://www.work.go.kr/)
