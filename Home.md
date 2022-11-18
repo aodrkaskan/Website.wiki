@@ -49,7 +49,7 @@
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석
-* [LG hello mobile](https://direct.lghellovision.net/)
+* [[LG hellovision mobile](https://direct.lghellovision.net/)](https://direct.lghellovision.net/)
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
