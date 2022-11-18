@@ -72,5 +72,5 @@
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
 * [yahoo](https://www.yahoo.com/)
-* [야놀자](https://www.yanolja.com/)
+* [yanolja](https://www.yanolja.com/)
 
