@@ -28,27 +28,28 @@
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
 * [danawa](http://www.danawa.com/)
+* [dart](https://dart.fss.or.kr/)-전자공시시스템
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
-* [dongsung](http://www.dong-sung.co.kr/)
+* [dong-sung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)-photos
-* [ERP](https://www.ecount.com/kr/)171577 YSLEE
-* [hometax](https://www.hometax.go.kr/)-국세청
+* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
+* [ecount](https://www.ecount.com/kr/)171577 YSLEE
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
+* [hometax](https://www.hometax.go.kr/)-국세청
 * [ikea](https://www.ikea.com/kr/ko/)
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
-* [kakao](https://www.kakaobank.com/)bank
+* [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea 구석구석](https://korean.visitkorea.or.kr/)
-* [lghello](https://direct.lghellovision.net/)-mobile
+* [LG hello mobile](https://direct.lghellovision.net/)
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
@@ -57,7 +58,7 @@
 * [NH bank](https://banking.nonghyup.com/)
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsunglife](https://www.samsunglife.com/)
+* [samsung life](https://www.samsunglife.com/)
 * [sgdigital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
