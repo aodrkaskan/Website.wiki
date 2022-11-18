@@ -35,17 +35,11 @@
 * [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)-photos
 * [ERP](https://www.ecount.com/kr/)171577 YSLEE
-
-
 * [hometax](https://www.hometax.go.kr/)-국세청
-
-
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
-
-
 * [kakao](https://www.kakaocorp.com/)-서비스-카카오톡-windows-(pc talk)
 * [kakao](https://www.kakaobank.com/)bank
 * [kbcard](https://card.kbcard.com/)
