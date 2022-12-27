@@ -23,7 +23,7 @@
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
-* [bokjiro](https://www.bokjiro.go.kr/)-기초연금
+* [bokjiro](https://www.bokjiro.go.kr/)
 * [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
