@@ -1,5 +1,5 @@
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보-3권-177page
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보-3권-177
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험](https://www.nhis.or.kr/)
@@ -65,7 +65,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)(Lucent Block)
+* [SOU](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
