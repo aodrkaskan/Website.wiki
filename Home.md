@@ -49,7 +49,7 @@
 * [kbstar](https://www.kbstar.com/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
-* [korea](https://korean.visitkorea.or.kr/)-구석구석
+* [korea](https://korean.visitkorea.or.kr/)
 * [LG hellovision mobile](https://direct.lghellovision.net/)
 * [lotto](https://www.lotto.co.kr/)
 * [melon](https://www.melon.com/)
@@ -65,7 +65,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)(Lucent Block)-부동산거래 플랫폼
+* [SOU](https://sou.place/)(Lucent Block)
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [twitter](https://twitter.com/)
