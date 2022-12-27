@@ -5,15 +5,15 @@
 * [국민건강보험](https://www.nhis.or.kr/)
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
-* [모바일신분증](https://www.mobileid.go.kr/mip/hps/main.do)-운전면허증
+* [모바일신분증](https://www.mobileid.go.kr/mip/hps/main.do)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰
 * [인터넷등기소](http://www.iros.go.kr/)
-* [자격의모든것](http://www.q-net.or.kr/)-자격증 확인
+* [자격의모든것](http://www.q-net.or.kr/)
 * [자동차검사예약](https://www.cyberts.kr/)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
-* [정부24](https://www.gov.kr/)-모바일 주민등록증
+* [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)
@@ -24,12 +24,12 @@
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)-기초연금
-* [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-소풍
+* [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
 * [danawa](http://www.danawa.com/)
-* [dart](https://dart.fss.or.kr/)-전자공시시스템
+* [dart](https://dart.fss.or.kr/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
 * [dong-sung](http://www.dong-sung.co.kr/)
