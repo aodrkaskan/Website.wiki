@@ -1,5 +1,5 @@
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보-3권-177
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보-3권-177P
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험](https://www.nhis.or.kr/)
@@ -37,7 +37,7 @@
 * [dong-sung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecoecrg](https://photos.google.com/share/AF1QipPmg1PzEaX1ebT49vg0qipoCM3qBYH-OM6mBn4fV2DBLegXlfAloXUnYSGkwfakFw?key=alQyMk5OaWVNdmJEVjE0dEFMN2E3MWE5bmZCRVl3)-photos
-* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtube
+* [ecoecrg](https://www.youtube.com/channel/UCbCgHTJ-54myO16-rraNTHA/featured?view_as=subscriber)-youtubes
 * [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
@@ -69,7 +69,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
 * [TV hobbang](http://tv.hobbang.net/)
-* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
+* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtubes
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)-입국 수속 온라인 서비스
 * [worknet](https://www.work.go.kr/)
