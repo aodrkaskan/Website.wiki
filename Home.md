@@ -1,5 +1,5 @@
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보-3권-177P
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-대동보(1978년도)-3권-177P
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험](https://www.nhis.or.kr/)
@@ -13,7 +13,7 @@
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK알뜰폰
 * [인터넷등기소](http://www.iros.go.kr/)
 * [자격의모든것](http://www.q-net.or.kr/)
-* [자동차검사예약](https://www.cyberts.kr/)
+* [자동차검사예약](https://www.cyberts.kr/)-다음 정기검사는 2024년1월20일 이전까지
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
@@ -29,7 +29,8 @@
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
-* [bucheon bus termina](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
+* [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)-부천(소풍)터미널 버스시간표 및 요금표
+
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
 * [cnc syntex editor](https://www.aggsoft.com/)
