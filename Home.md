@@ -70,6 +70,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
 * [TV hobbang](http://tv.hobbang.net/)
+* [teknit](https://blog.naver.com/teknit)-blog
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtubes
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)-입국에 필요한 신고를 웹에서 할수있는 서비스
