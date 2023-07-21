@@ -74,6 +74,7 @@
 * [SOU](https://sou.place/)-부동산 수익 증권 거래 플랫폼 서비스
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtubes
+* [threads](https://www.threads.net/)-스레드
 * [twitter](https://twitter.com/)
 * [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)-입국에 필요한 신고를 웹에서 할수있는 서비스
 * [worknet](https://www.work.go.kr/)
