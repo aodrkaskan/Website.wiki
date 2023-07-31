@@ -15,7 +15,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023-07-19 재산세를 납부했다.
 * [자격의모든것](http://www.q-net.or.kr/)-공단에 방문하여 자격증에 사진 부착
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024년1월20일 이전까지
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024-01-20 이전까지 받아야합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
