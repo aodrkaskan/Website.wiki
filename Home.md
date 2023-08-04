@@ -1,21 +1,21 @@
 * [EC story](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
-* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권-177p
+* [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978년도)-3권.177p
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023-07-06 건강검진을 받았다.
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06 건강검진을 받았다.
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://order.goobne.co.kr:8481/)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SK으로 요금제 바꿈
-* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023-12-31 까지 ***님의 적성검사 기간 입니다.
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16 SK 알뜰폰으로 요금제(LTE 든든아이즈 200분/3.5G) 바꿈.
+* [안전운전 통합민원(운전면허증)](https://www.safedriving.or.kr/)-2023.12.31 까지 이**님의 적성검사 기간 입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-2023-07-19 재산세를 납부했다.
+* [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19 재산세를 납부했다.
 * [자격의모든것](http://www.q-net.or.kr/)-자격증에 사진 부착은 공단에 방문 하여야 합니다.
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024-01-20 이전까지 받아야 합니다.
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기검사는 2024.01.20 이전까지 받아야 합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)-모바일 주민등록증
 * [청남대](https://chnam.chungbuk.go.kr/index.do)
