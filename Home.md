@@ -13,9 +13,9 @@
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰가입-20221116
 * [안전운전(면허증)통합민원](https://www.safedriving.or.kr/)
 * [인터넷등기소](http://www.iros.go.kr/)
-* [인터넷지로](https://www.giro.or.kr/index.giro)-재산세,주민세
+* [인터넷지로](https://www.giro.or.kr/index.giro)-재산세2023.07.19. 주민세2023.08.12.납부했다.
 * [자격의모든것](http://www.q-net.or.kr/)-자격증 진위확인-19770426
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차
+* [자동차검사예약](https://www.cyberts.kr/)-K3자동차 다음 정기검사는 2024.01.20. 이전까지 받아야 합니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
