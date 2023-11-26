@@ -41,12 +41,12 @@
 * [DB손해보험](https://www.idbins.com/)
 * [DONGSUNG](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecount](https://www.ecount.com/kr/)
+* [ECOUNT](https://www.ecount.com/kr/)-ERP
 * [Facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
 * [Google](https://www.google.co.kr/)
 * [Hometax](https://www.hometax.go.kr/)
-* [ikea](https://www.ikea.com/kr/ko/)
+* [IKEA](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)-세계주요지수
 * [kakao](https://www.kakaocorp.com/)-pc talk은 기술과 서비스에서,서비스-카카오톡-windows-(pc talk)
@@ -58,7 +58,7 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
 * [LG hellovision](https://direct.lghellovision.net/)-TV,인터넷 2021.03.04.-2024.03.03. 월/26,400원에 3년계약함.
-* [melon](https://www.melon.com/)
+* [Melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
