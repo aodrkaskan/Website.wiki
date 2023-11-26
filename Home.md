@@ -28,14 +28,14 @@
 * [한화손해보험](https://www.hwgeneralins.com/)
 * [aodrkaskan](https://photos.app.goo.gl/JtfBVF16eaMzjYdD7)-photo
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
-* [appsheet](https://appsheet.com)
+* [AGG software](https://www.aggsoft.com/)-cnc syntex editor
+* [AppSheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
 * [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
-* [citi bank](https://www.citibank.co.kr/)
-* [cnc syntex editor](https://www.aggsoft.com/)
+* [citi bank](https://www.citibank.co.kr/) 
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)
