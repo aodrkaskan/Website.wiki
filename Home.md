@@ -16,7 +16,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19.-재산세 납부함 2023.08.12.-주민세 납부함
 * [자격의모든것](http://www.q-net.or.kr/)-1977.04.26.-자격증 진위확인
-* [자동차검사예약](https://www.cyberts.kr/)-2024.01.22.-K3 정기검사 예약일은 월요일입니다.
+* [자동차검사예약](https://www.cyberts.kr/)-2024.01.22.-K3 정기검사 예약일은 월요일입니다
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
@@ -52,12 +52,12 @@
 * [kakao](https://www.kakaocorp.com/)-pc talk은 기술과 서비스에서,서비스-카카오톡-windows-(pc talk)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)-PAY
-* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
+* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다
 * [kbstar](https://www.kbstar.com/)-2024.01.13.-적십자회비 납부함
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
-* [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함.
+* [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함
 * [Melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
