@@ -12,7 +12,7 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰가입
-* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차운전면허증 적성검사기간-2028.01.01.-2028.12.31.
+* [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차운전면허증 적성검사 기간
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19.-재산세 납부함 2023.08.12.-주민세 납부함
 * [자격의모든것](http://www.q-net.or.kr/)-1977.04.26.자격증 진위확인
