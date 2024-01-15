@@ -57,7 +57,7 @@
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
-* [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-TV,인터넷은 2024년3월3일 까지 월/26,400원에 3년계약함.
+* [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷은 까지 월/26,400원에 3년계약함.
 * [Melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
