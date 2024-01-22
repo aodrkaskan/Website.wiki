@@ -16,7 +16,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)-2023.07.19.-재산세 납부함,  -2023.08.12.-주민세 납부함.
 * [자격의모든것](http://www.q-net.or.kr/)-1977.04.26.-자격증 진위확인
-* [자동차검사예약](https://www.cyberts.kr/)-2024.01.22.-K3 자동차 정기검사 예약일은 월요일입니다.
+* [자동차검사예약](https://www.cyberts.kr/)-2024.01.22.-K3 자동차 다음 정기(종합)검사기간은:2025.12.20.-2026.01.20.까지입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [포항행복수산](https://susanchon.com/home/root/index.php)
