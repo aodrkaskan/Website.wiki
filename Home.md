@@ -56,6 +56,7 @@
 * [kbcard](https://card.kbcard.com/)-PAY
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)-2024.01.13.-적십자회비 납부함.
+* [kia](https://update.kia.com/KR/KO/Main)-2024.02.12.-네비게이션 업데이트
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
