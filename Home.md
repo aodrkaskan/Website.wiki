@@ -7,6 +7,8 @@
 * [국민연금공단](https://www.nps.or.kr/)
 * [굽네치킨](https://goobne.co.kr)
 * [동행복권](https://dhlottery.co.kr/)
+* [맹감나무](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
+* [맹감나무](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [모닝글로리](https://www.mgstore.co.kr/)
 * [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-자동차 모바일운전면허증 등록함.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
@@ -26,8 +28,6 @@
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)
-* [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
-* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
 * [AppSheet](https://appsheet.com)
 * [AUCTION](http://www.auction.co.kr/)
