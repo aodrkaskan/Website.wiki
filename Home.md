@@ -1,3 +1,4 @@
+* [스레드](https://www.threads.net/@teknitcoltd)
 * [공지사항](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978年(戊午)刊)-3권-177P
