@@ -33,7 +33,7 @@
 * [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
-* [app sheet](https://appsheet.com)
+* [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
 * [autodesk drive](https://drive.autodesk.com/)
 * [bokjiro](https://www.bokjiro.go.kr/)
@@ -48,7 +48,7 @@
 * [ecount](https://www.ecount.com/kr/)-ERP
 * [facebook](https://www.facebook.com/)
 * [GitHub](https://github.com/)
-* [Google](https://www.google.co.kr/)
+* [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
 * [hometax](https://www.hometax.go.kr/)-연말정산간소화
 * [ikea](https://www.ikea.com/kr/ko/)
@@ -64,7 +64,7 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)-구석구석,축제
 * [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함.
-* [Melon](https://www.melon.com/)
+* [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
@@ -78,7 +78,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)-PAY
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [SOU](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
+* [sou](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
