@@ -1,4 +1,4 @@
-* [가제트](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)-Gazette
+* [가물치](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978年(戊午)刊)-3권-177P
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -11,7 +11,7 @@
 * [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-자동차 모바일운전면허증 등록함.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [스레드](https://www.threads.net/@teknitcoltd)-Threads
+* [스레드](https://www.threads.net/@teknitcoltd)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
