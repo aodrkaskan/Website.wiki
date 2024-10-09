@@ -47,7 +47,7 @@
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)-ERP
 * [facebook](https://www.facebook.com/)
-* [GitHub](https://github.com/)
+* [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
 * [hometax](https://www.hometax.go.kr/)-연말정산간소화
