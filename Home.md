@@ -83,7 +83,7 @@
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-youtube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
-* [Visit Japan Web](https://vjw-lp.digital.go.jp/ko/)
+* [Visit Japan web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/)
 * [yahoo](https://www.yahoo.com/)
 * [yanolja](https://www.yanolja.com/)
