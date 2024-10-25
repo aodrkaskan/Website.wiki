@@ -12,6 +12,7 @@
 * [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-자동차 모바일운전면허증 등록함.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
+* [실손24](https://www.silson24.or.kr/)
 * [스레드](https://www.threads.net/@teknitcoltd)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
 * [아하사전](http://aha-dic.com/)
