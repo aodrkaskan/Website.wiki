@@ -29,7 +29,7 @@
 * [포항행복수산](https://susanchon.com/home/root/index.php)
 * [한국부동산감정원](https://www.reb.or.kr/)
 * [한국생산성본부](https://license.kpc.or.kr/)-정보,기술자격(ITQ),excel
-* [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표 시스템
+* [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)-차도리 ECO 운전자보험1804/무배당/ 2018.05.15.-2038.05.15.
