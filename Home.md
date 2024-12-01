@@ -32,7 +32,7 @@
 * [한국예탁결재원](https://evote.ksd.or.kr/)-전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
-* [한화손해보험](https://www.hwgeneralins.com/)-차도리 ECO 운전자보험1804/무배당/ 2018.05.15.-2038.05.15.
+* [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
 * [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
@@ -45,7 +45,7 @@
 * [citi bank](https://www.citibank.co.kr/) 
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
-* [DB손해보험](https://www.idbins.com/)-프로미라이프 실손의료비보험1804/무배당/ 2018.06.18.-2033.06.18.
+* [DB손해보험](https://www.idbins.com/)-2018.06.18.-2033.06.18.-프로미라이프 실손의료비보험1804/무배당/
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)-ERP
@@ -75,7 +75,7 @@
 * [PDF-JPG](https://www.ilovepdf.com/ko)-변환
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsung life](https://www.samsunglife.com/)-아름다운 준비보험/무배당/ 2011.12.24.-2026.12.24.
+* [samsung life](https://www.samsunglife.com/)-2011.12.24.-2026.12.24.-아름다운 준비보험/무배당/
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
