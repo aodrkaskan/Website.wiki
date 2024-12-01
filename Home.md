@@ -44,7 +44,7 @@
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/) 
 * [danawa](http://www.danawa.com/)
-* [daum](https://www.daum.net/)
+* [DAUM](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)-2018.06.18.-2033.06.18.-프로미라이프 실손의료비보험1804/무배당/
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
