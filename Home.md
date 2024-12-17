@@ -33,7 +33,7 @@
 * [한국의산하](http://www.koreasanha.net/)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
-* [aodrkaskan](https://photos.app.goo.gl/neCyTR5vpewcBArr8)-photo
+* [aodrkaskan](https://drive.google.com/drive/folders/1ojqd-z_9iLc4EHlQg8Oty1SFE7rh08zr)-jpg
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-youtube
 * [AGG software](https://www.aggsoft.com/)-cnc syntex editor
 * [appsheet](https://appsheet.com)
