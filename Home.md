@@ -79,7 +79,7 @@
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
-* [shinhan card](https://www.shinhancard.com/)-PAY
+* [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)
 * [TV hobbang](http://tv.hobbang.net/)
