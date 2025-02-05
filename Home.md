@@ -48,7 +48,7 @@
 * [DB손해보험](https://www.idbins.com/)-2018.06.18.-2033.06.18.-프로미라이프 실손의료비보험1804/무배당/
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
-* [ecount](https://www.ecount.com/kr/)-ERP
+* [ecount](https://www.ecount.com/kr/)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
@@ -59,7 +59,7 @@
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
-* [kbcard](https://card.kbcard.com/)-PAY
+* [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)
 * [kia](https://update.kia.com/KR/KO/Main)-2024.02.12.-네비게이션 업데이트
