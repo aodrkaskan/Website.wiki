@@ -1,6 +1,6 @@
 * [가사](https://drive.google.com/drive/folders/1PIkbk-_ciesVZdVg-gnOn3Nhud-zlAJ7)
 * [DCIM](https://drive.google.com/drive/folders/1ojqd-z_9iLc4EHlQg8Oty1SFE7rh08zr?usp=drive_link)
-* [document](https://docs.google.com/spreadsheets/d/1dOMn9sKNidFiaZMGqwoF_qIqs5ktURx76crXpUEf9OM/edit?gid=0#gid=0)
+* [document]
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
 * [knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
@@ -8,5 +8,6 @@
 * [music](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
+* [reference](https://docs.google.com/spreadsheets/d/1dOMn9sKNidFiaZMGqwoF_qIqs5ktURx76crXpUEf9OM/edit?gid=0#gid=0)
 * [text](https://drive.google.com/drive/folders/1Mfqle9s0AeWEAJJyAPLuYAaOz3apEzt_?usp=drive_link)
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
