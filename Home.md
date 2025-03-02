@@ -1,4 +1,3 @@
-* [kakao story ](https://story.kakao.com/essi1952)
 * [경기지역화폐](https://www.gmoney.or.kr/base/main/view)
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(戊午年刊-1978)-평3-177p
 * [경주이씨중앙화수회](http://gjlee.org/)
@@ -33,7 +32,6 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
 * [Arial](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
-* [aodrkaskan](https://drive.google.com/drive/folders/1ojqd-z_9iLc4EHlQg8Oty1SFE7rh08zr)-DCIM
 * [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube 
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
