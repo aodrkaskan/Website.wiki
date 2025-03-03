@@ -64,12 +64,13 @@
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
+* [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함.
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
-* [nextrade](https://www.nextrade.co.kr/)-새로운 증권거래 플랫폼
+* [nextrade](https://www.nextrade.co.kr/)-NXT-새로운 증권거래 플랫폼
 * [NH bank](https://banking.nonghyup.com/)
 * [PDF-JPG](https://www.ilovepdf.com/ko)
 * [rosa0189](https://blog.naver.com/rosa0189)
