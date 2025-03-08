@@ -84,7 +84,7 @@
 * [SK broadband](https://www.skbroadband.com/main.do)
 * [sou](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
 * [TV hobbang](http://tv.hobbang.net/)
-* [TEKnitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube 
+* [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
 * [twitter](https://x.com)
 * [visit Japan web](https://vjw-lp.digital.go.jp/ko/)
