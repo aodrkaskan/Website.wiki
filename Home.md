@@ -32,7 +32,7 @@
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
 * [Arial](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)
-* [AODRKASKAN](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
+* [aodrkaskan](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)-YouTube
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
