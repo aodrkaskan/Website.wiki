@@ -86,8 +86,8 @@
 * [teknitcoltd](https://www.threads.net/@teknitcoltd)-Threads
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
-* [twitter](https://x.com)
 * [TV hobbang](http://tv.hobbang.net/)
+* [twitter](https://x.com)
 * [visit Japan web](https://vjw-lp.digital.go.jp/ko/)
 * [worknet](https://www.work.go.kr/)
 * [yahoo](https://www.yahoo.com/)
