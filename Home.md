@@ -53,7 +53,6 @@
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
-* [kakao story](https://story.kakao.com/essi1952)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
