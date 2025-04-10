@@ -17,7 +17,7 @@
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
-* [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위확인은: 77224518708W-19770
+* [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위확인은: 77224518708W-19770426
 * [자동차검사예약](https://www.cyberts.kr/)-2025.12.20.-2026.01.20.-K3 자동차 다음 정기(종합)검사 기간입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
