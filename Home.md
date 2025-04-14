@@ -49,7 +49,7 @@
 * [hidigital](https://www.hidigital.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
-* [in](https://www.linkedin.com/)-Linkedin
+* [in](https://www.linkedin.com/)-Linkedin은 링크드인은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
 * [kakao](https://www.kakaocorp.com/)
