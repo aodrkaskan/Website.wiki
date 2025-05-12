@@ -47,6 +47,7 @@
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
+* [hipass](https://www.hipass.co.kr/)-고속도로 통행료 홈페이지
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [in](https://www.linkedin.com/)-Linkedin은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
