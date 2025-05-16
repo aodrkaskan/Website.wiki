@@ -11,7 +11,7 @@
 * [모바일 신분증](https://www.mobileid.go.kr/)-2023.10.24.-자동차 모바일운전면허증 등록함.
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [실손24](https://www.silson24.or.kr/)-2025.05.16.-처음으로(삼성-DB)보험금 청구함.
+* [실손24](https://www.silson24.or.kr/)-2025.05.16.-처음으로 (삼성-DB) 보험금 청구함.
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
