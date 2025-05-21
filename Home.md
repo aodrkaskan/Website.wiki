@@ -12,6 +12,7 @@
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [실손24](https://www.silson24.or.kr/)-2025.05.16.-처음으로 나의 실손청구 (삼성-DB) 함.
+* [아이비의원](http://www.ibplastic.co.kr/)-피부관리.
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
