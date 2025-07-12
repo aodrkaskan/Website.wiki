@@ -83,7 +83,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [sou](https://sou.place/)-Lucentblock 부동산 토큰증권 플랫폼
+* [sou](https://sou.place/)-Lucentblock
 * [teknitcoltd](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit#gid=853683780)-Memo
 * [teknitcoltd](https://www.youtube.com/user/teknitcoltd)-YouTube
 * [threads](https://www.threads.net/)
