@@ -72,7 +72,7 @@
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
-* [NEXTRADE](https://www.nextrade.co.kr/)-NXT-새로운 증권거래 플랫폼
+* [NEXTRADE](https://www.nextrade.co.kr/)-NXT
 * [NH bank](https://banking.nonghyup.com/)
 * [PDF-JPG](https://www.ilovepdf.com/ko)
 * [rosa0189](https://blog.naver.com/rosa0189)
