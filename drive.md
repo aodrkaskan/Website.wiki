@@ -22,4 +22,5 @@
 * [xlsx](https://drive.google.com/drive/folders/1NlSCquf5wHN823DxJSW7w5qgqRCIUfYQ?usp=drive_link)
 * [youtube](https://www.youtube.com/channel/UC6KsXIUJ0AzotNouahzsJ0w)
 * [연산군(燕山君)10년의 생원시 목록](http://people.aks.ac.kr/front/dirSer/exm/exmView.aks?exmId=EXM_SA_6JOa_1504_001640&category=dirSer&isEQ=true&kristalSearchArea=B)-모산공
+* [한국학자료통합플랫폼](https://kdp.aks.ac.kr/)-연산군(燕山君)10년(1504년)갑자(甲子)식년시(式年試) [생원]3등(三等)43위-모산공
 * [대안동](https://www.youtube.com/watch?v=ksXo2jz_FrA)
