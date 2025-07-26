@@ -7,8 +7,7 @@
 * [knitting machine](https://drive.google.com/drive/folders/1ooaphtbvph03SmDrgoVhYX4GW_GuM3Z4?usp=drive_link)
 * [korbit](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [lyrics](https://drive.google.com/drive/folders/1PIkbk-_ciesVZdVg-gnOn3Nhud-zlAJ7)
-* [microsoft](https://onedrive.live.com/?id=root&cid=B3313DA0091A6176&sb=name&sd=1)-
-teknitcoltd
+* [microsoft](https://onedrive.live.com/?id=root&cid=B3313DA0091A6176&sb=name&sd=1)-teknitcoltd
 * [MP3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [MP4](https://drive.google.com/drive/folders/1TRJ9YaI1bI7m_6u4RGMCdo6BBLbBLQK2?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
