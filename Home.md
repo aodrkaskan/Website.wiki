@@ -56,7 +56,7 @@
 * [in](https://www.linkedin.com/)-Linkedin은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
-* [K-vote](https://evote.ksd.or.kr/)-전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
+* [K-vote](https://evote.ksd.or.kr/)-한국예탁결제원 전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
