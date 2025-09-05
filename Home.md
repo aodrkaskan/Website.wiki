@@ -17,7 +17,6 @@
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-2025.09.04.-으뜸효율 가전제품 환급사업에 환급 신청함(김치냉장고, 냉장고)
-
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위확인은: 77224518708W-19770426
