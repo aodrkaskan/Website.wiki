@@ -63,7 +63,7 @@
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)-주민세,적십자회비,재산세(연희,대성)를 이체함.
-* [kia](https://update.kia.com/KR/KO/Main)-2025.09.06.-내비게이션을 업데이트했다.플랫폼명:경제형 5세대 내비게이션ㅣ소프트웨어버전:YD.KOR.SOP.049.241120
+* [kia](https://update.kia.com/KR/KO/Main)-2025.09.06.-내비게이션을 업데이트했다.플랫폼명:경제형 5세대ㅣ소프트웨어버전:YD.KOR.SOP.049.241120
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
