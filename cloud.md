@@ -2,7 +2,7 @@
 * [DCIM](https://drive.google.com/drive/folders/1ojqd-z_9iLc4EHlQg8Oty1SFE7rh08zr?usp=drive_link)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
-* [espresso](https://docs.google.com/spreadsheets/d/1uBb7CyeIPBQ5STwLZYXhmPF9YwfbhlzDj3lBIW85K4E/edit?usp=sharing)-커피
+* [Americano](https://docs.google.com/spreadsheets/d/1uBb7CyeIPBQ5STwLZYXhmPF9YwfbhlzDj3lBIW85K4E/edit?usp=sharing)-커피
 * [instagram](https://www.instagram.com/teknitcoltd)
 * [ITQ](https://drive.google.com/drive/folders/1614yYQCZMEoG-ClKFNFjDNEvIVfSTTx8)
 * [kakao story](https://story.kakao.com/essi1952)
