@@ -68,7 +68,7 @@
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
-* [LG hellovision](https://direct.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함.
+* [LG hellovision](https://www.lghellovision.net/)-2021.03.04.-2024.03.03.-TV,인터넷 월/26,400원에 3년 계약함.
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
