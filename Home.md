@@ -5,7 +5,7 @@
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06.-건강검진을 받음.
 * [국민연금공단](https://www.nps.or.kr/)-1989.04.01.-가입내역 조회
 * [굽네치킨](https://goobne.co.kr/)
-* [대한민국 표준시](http://time.ewha.or.kr/skst.html)-우리나라 현재 시간
+* [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9 (우리나라 현재 시간)
 * [동양인쇄문구](http://kingpr.inspi.kr/)-2024.10.17.-봉투 인쇄한것 찾음(合計: 158매)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
