@@ -55,7 +55,6 @@
 * [hipass](https://www.hipass.co.kr/)-고속도로 통행료 홈페이지
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
-* [in](https://www.linkedin.com/)-Linkedin은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
 * [K-vote](https://evote.ksd.or.kr/)-한국예탁결제원 전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
@@ -70,6 +69,7 @@
 * [korea](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)-2025.09.26.-인터넷 연결 선하고 무선 랜, 공유기를 교체했다.
+* [LinkedIn](https://www.linkedin.com/)-Linkedin은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
