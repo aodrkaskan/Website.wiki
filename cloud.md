@@ -1,5 +1,5 @@
 * [Americano](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t?usp=sharing)
-* [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)-유행어
+* [buzzword](https://docs.google.com/spreadsheets/d/1aYfZocT3itKq79ZwHZzyCRyld3mBn2fidgtdTC0LdQ8/edit?usp=sharing)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
 * [dwg](https://drive.google.com/drive/folders/1U7lW328aTegEvajrQnODhAnhnGzQSKdU)
 * [instagram](https://www.instagram.com/teknitcoltd)
@@ -12,7 +12,7 @@
 * [microsoft](https://onedrive.live.com/?id=root&cid=B3313DA0091A6176&sb=name&sd=1)
 * [MP3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
 * [pdf](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
-* [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)-유행가
+* [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
 * [reference](https://docs.google.com/spreadsheets/d/1TVeUP8iS5qR3flBhh33wnBufCYuUmCBXo1_oxkPoRlY/edit?usp=drive_link)
