@@ -5,7 +5,7 @@
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-2023.07.06.-건강검진을 받음.
 * [국민연금공단](https://www.nps.or.kr/)-1989.04.01.-가입내역 조회
 * [굽네치킨](https://goobne.co.kr/)
-* [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9 (우리나라 현재 시간)
+* [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
 * [동양인쇄문구](http://kingpr.inspi.kr/)-2024.10.17.-봉투 인쇄한것 찾음(合計: 158매)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
@@ -41,7 +41,7 @@
 * [bucheon bus terminal](http://japong.com/korea/gg/bucheon/bucheon_bus_terminal.htm)
 * [bucheon city](http://www.bucheon.go.kr/)
 * [citi bank](https://www.citibank.co.kr/)
-* [clovanote](https://clovanote.naver.com/)-모바일과 PC 어디서든 편하게 녹음해요.
+* [clovanote](https://clovanote.naver.com/)
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
 * [DB손해보험](https://www.idbins.com/)-2018.06.18.-2033.06.18.-프로미라이프 실손의료비보험1804/무배당/
@@ -52,7 +52,7 @@
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
-* [hipass](https://www.hipass.co.kr/)-고속도로 통행료 홈페이지
+* [hipass](https://www.hipass.co.kr/)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
@@ -69,7 +69,7 @@
 * [korea](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)-2025.09.26.-인터넷 연결 선하고 무선 랜, 공유기를 교체했다.
-* [LinkedIn](https://www.linkedin.com/)-Linkedin은 미국의 비즈니스 중심의 소셜 네트워크 서비스이다.
+* [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
