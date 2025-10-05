@@ -85,7 +85,7 @@
 * [shinhan bank](https://www.shinhan.com/)
 * [shinhan card](https://www.shinhancard.com/)
 * [SK broadband](https://www.skbroadband.com/main.do)
-* [sou](https://sou.place/)-Lucentblock
+* [sou](https://sou.place/)
 * [threads](https://www.threads.net/)
 * [TV hobbang](http://tv.hobbang.net/)
 * [twitter](https://x.com)
