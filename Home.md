@@ -64,6 +64,7 @@
 * [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
 * [kbstar](https://www.kbstar.com/)
 * [kia](https://update.kia.com/KR/KO/Main)-2025.09.21.-내비게이션을 업데이트했다.플랫폼명: 경제형 5세대ㅣ소프트웨어버전: YD.KOR.SOP.049.241120
+* [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
 * [korea](https://korean.visitkorea.or.kr/)
