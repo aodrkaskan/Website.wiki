@@ -67,7 +67,7 @@
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://exchange.korbit.co.kr/)
-* [korea](https://korean.visitkorea.or.kr/)
+* [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)-2025.09.26.-인터넷 연결 선하고 무선 랜, 공유기를 교체했다.
 * [LinkedIn](https://www.linkedin.com/)
