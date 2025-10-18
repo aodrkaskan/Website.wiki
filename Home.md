@@ -57,11 +57,11 @@
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
 * [investing](https://kr.investing.com)
-* [K-vote](https://evote.ksd.or.kr/)-한국예탁결제원 전자투표 시스템(주민등록번호 입력하고 카카오 인증 요청)
+* [K-vote](https://evote.ksd.or.kr/)-한국예탁결제원 전자투표 시스템(주주에서 주민등록번호 입력하고 카카오 인증 요청)
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
-* [kbsec](https://www.kbsec.com/)-H-able은 고객서비스에서,온라인트레이닝 항목의 다운로드센터를 클릭합니다.
+* [kbsec](https://www.kbsec.com/)-H-able은 pc트레이딩에서 다운로드합니다.
 * [kbstar](https://www.kbstar.com/)
 * [kia](https://update.kia.com/KR/KO/Main)-2025.09.21.-내비게이션을 업데이트했다.플랫폼명: 경제형 5세대ㅣ소프트웨어버전: YD.KOR.SOP.049.241120
 * [klook](https://www.klook.com/ko/)
