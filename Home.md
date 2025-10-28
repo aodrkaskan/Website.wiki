@@ -34,7 +34,7 @@
 * [한국의 과거급제자](https://kdp.aks.ac.kr/inde/main?itemId=8)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
 * [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
-* [현대티앤알](http://hdtnr.co.kr/product-blackbox/)-2025.10.27.-블랙박스(TNR T5)를 교체하고 계좌 이체했다.
+* [현대티앤알](http://hdtnr.co.kr/product-blackbox/)-2025.10.27.- 여명 불랙박스에서 블랙박스(TNR T5)를 교체하고 계좌 이체했다.
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
