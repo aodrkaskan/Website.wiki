@@ -54,7 +54,7 @@
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
-* [hipass](https://www.hipass.co.kr/)
+* [hipass](https://www.hipass.co.kr/)-2025.10.30.-하이패스 단말기,카드 택배로 받아서 등록하고 설치함.
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
