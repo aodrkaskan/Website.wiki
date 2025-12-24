@@ -13,12 +13,12 @@
 * [lyrics](https://drive.google.com/drive/folders/1PIkbk-_ciesVZdVg-gnOn3Nhud-zlAJ7)
 * [microsoft](https://onedrive.live.com/?id=root&cid=B3313DA0091A6176&sb=name&sd=1)
 * [MP3](https://drive.google.com/drive/folders/1EdkDQP6Ijv9KRKbUJaqq6rBmyYNPBNr-?usp=drive_link)
-* [MP4](https://drive.google.com/drive/folders/1-ySvVCyA-nCapLjcmUnWnrN8Wsk8uakV?usp=sharing)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1bidEA6atUpivFn_LTEaOZE56zYhKLPtCRCPJf13BIFc/edit?usp=sharing)
 * [schedule](https://docs.google.com/spreadsheets/d/1ZQpSHF8lYU81XyzUIUAWOnF3TCSUwGy0KbKbflcNwrI/edit?usp=drive_link)
+* [shorts](https://www.youtube.com/@zkzkdhxhr25/shorts)
 * [smartphone application](https://docs.google.com/spreadsheets/d/1kbBlfOCAI-U811KwGYodn5aX7iXteUg-68yEFazrhvo/edit?usp=sharing)-Galaxy S24 / SM-S921N
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
