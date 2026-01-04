@@ -3,18 +3,18 @@
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
 * [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진 받음(2023.07.06) 
-* [국민연금공단](https://www.nps.or.kr/)-1989.04.01.-가입내역 조회
+* [국민연금공단](https://www.nps.or.kr/)-최초 가입일(1989.04.01)
 * [굽네치킨](https://goobne.co.kr/)
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
-* [동양인쇄문구](http://kingpr.inspi.kr/)-2024.10.17.-봉투 인쇄한것 찾음(合計: 158매)
+* [동양인쇄문구](http://kingpr.inspi.kr/)-봉투 인쇄한것 158매 찾음(2024.10.17)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
-* [모바일신분증](https://www.mobileid.go.kr/)-2023.10.24.-자동차 모바일운전면허증 등록함.
+* [모바일신분증](https://www.mobileid.go.kr/)-자동차 모바일운전면허증 등록함(2023.10.24)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [실손24](https://www.silson24.or.kr/)-2025.05.16.-처음으로 나의 실손청구 (삼성-DB) 함.
+* [실손24](https://www.silson24.or.kr/)-처음으로 나의 실손청구 (삼성-DB)함(2025.05.16)
 * [아이비의원](http://www.ibplastic.co.kr/)-2025.05.27.-피부관리.(이마부터-양볼까지)
-* [아이즈모바일](https://www.eyes.co.kr/main/MN)-2022.11.16.-SKT 알뜰폰 가입함.
+* [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입함(2022.11.16)
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-2025.09.04.-냉장고,김치냉장고 으뜸효율 가전제품 환급 신청함.
