@@ -21,7 +21,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위확인은: 77224518708W-19770426
-* [자동차검사예약](https://www.cyberts.kr/)-2025.12.20.-2026.01.20.-K3 자동차 다음 정기(종합)검사 기간입니다.
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은:  2025.12.20. - 2026.01.20. 까지입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)-2025.10.22.-왼쪽에 코로나, 오른쪽에 인플루엔자, 예방주사를 무료로 맞았다.
