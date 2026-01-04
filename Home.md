@@ -2,7 +2,7 @@
 * [경주시립도서관](http://jokbo.gyeongju.go.kr/bbs/board.php?bo_table=familytree&page=11&page=18)-경주이씨대동보(1978-戊午年刊)-평3-177
 * [경주이씨중앙화수회](http://gjlee.org/)
 * [고용보험](https://www.ei.go.kr/)
-* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진 받음.2023.07.06. 
+* [국민건강보험공단](http://www.nhis.or.kr/nhis/index.do)-건강검진 받음(2023.07.06) 
 * [국민연금공단](https://www.nps.or.kr/)-1989.04.01.-가입내역 조회
 * [굽네치킨](https://goobne.co.kr/)
 * [대한민국 표준시](http://time.ewha.or.kr/skst.html)-UTC+9
