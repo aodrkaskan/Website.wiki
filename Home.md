@@ -24,7 +24,7 @@
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은(2025.12.20-2026.01.20)
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
-* [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)-2025.10.22.-왼쪽에 코로나, 오른쪽에 인플루엔자, 예방주사를 무료로 맞았다.
+* [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)-왼쪽에 코로나, 오른쪽에 인플루엔자, 예방주사를 무료로 맞았다(2025.10.22)
 * [카카오톡](https://download-forum.co.kr/entry/kakaotalk)
 * [코원하우스](https://www.coone.co.kr/)
 * [털린 내 정보 찾기 서비스](https://kidc.eprivacy.go.kr/)
@@ -34,8 +34,8 @@
 * [한국역대인물종합정보시스템](http://people.aks.ac.kr/)
 * [한국의 과거급제자](https://kdp.aks.ac.kr/inde/main?itemId=8)
 * [한국족보편찬위원회](http://www.allkorean.co.kr/)
-* [한화손해보험](https://www.hwgeneralins.com/)-2018.05.15.-2038.05.15.-차도리 ECO 운전자보험1804/무배당/
-* [현대티앤알](http://hdtnr.co.kr/product-blackbox/)-2025.10.27.-노동복지회관 앞 여명에서 블랙박스(TNR T5)를 교체했다.(UNIQ player PC뷰어 다운로드)
+* [한화손해보험](https://www.hwgeneralins.com/)-차도리 ECO 운전자보험1804/무배당/가입 기간(2018.05.15-2038.05.15)
+* [현대티앤알](http://hdtnr.co.kr/product-blackbox/)-노동복지회관 앞 여명에서 블랙박스(TNR T5)를(2025.10.27)교체했다(UNIQ player PC뷰어 다운로드)
 * [AGG software](https://www.aggsoft.com/)
 * [appsheet](https://appsheet.com)
 * [auction](http://www.auction.co.kr/)
@@ -49,7 +49,7 @@
 * [coupang](https://www.coupang.com/)
 * [danawa](http://www.danawa.com/)
 * [daum](https://www.daum.net/)
-* [DB손해보험](https://www.idbins.com/)-2018.06.18.-2033.06.18.-프로미라이프 실손의료비보험1804/무배당/
+* [DB손해보험](https://www.idbins.com/)-프로미라이프 실손의료비보험1804/무배당/가입 기간(2018.06.18-2033.06.18)
 * [dongsung](http://www.dong-sung.co.kr/)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
@@ -57,7 +57,7 @@
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
 * [hidigital](https://www.hidigital.co.kr/)
-* [hipass](https://www.hipass.co.kr/)-2025.10.30.-하이패스 단말기,카드 택배로 받아서 등록하고 설치함.
+* [hipass](https://www.hipass.co.kr/)-하이패스 단말기,카드 택배로 받아서 등록하고 설치함(2025.10.30)
 * [hometax](https://www.hometax.go.kr/)
 * [ikea](https://www.ikea.com/kr/ko/)
 * [instagram](https://www.instagram.com/)
@@ -68,13 +68,13 @@
 * [kbcard](https://card.kbcard.com/)
 * [kbsec](https://www.kbsec.com/)-H-able은 pc트레이딩에서 다운로드합니다.
 * [kbstar](https://www.kbstar.com/)
-* [kia](https://update.kia.com/KR/KO/Main)-2025.09.21.-내비게이션을 업데이트했다.플랫폼명: 경제형 5세대ㅣ소프트웨어버전: YD.KOR.SOP.049.241120
+* [kia](https://update.kia.com/KR/KO/Main)-내비게이션을 업데이트했다(2025.09.21)경제형 5세대ㅣ소프트웨어버전:YD.KOR.SOP.049.241120
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
 * [korbit](https://www.korbit.co.kr/trade/?market=btc-krw)
 * [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
-* [LG hellovision](https://www.lghellovision.net/)-2025.09.26.-인터넷 연결 선하고 무선 랜, 공유기를 교체했다.
+* [LG hellovision](https://www.lghellovision.net/)-인터넷 연결 선하고 무선 랜,공유기를 교체했다(2025.09.26)
 * [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
 * [MSN](https://www.msn.com/ko-kr/)
@@ -85,7 +85,7 @@
 * [PDF-JPG](https://www.ilovepdf.com/ko)
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsung life](https://www.samsunglife.com/)-2011.12.24.-2026.12.24.-아름다운 준비보험/무배당/
+* [samsung life](https://www.samsunglife.com/)-아름다운 준비보험/무배당/가입 기간(2011.12.24-2026.12.24)
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
