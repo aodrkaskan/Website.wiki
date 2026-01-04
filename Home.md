@@ -12,7 +12,7 @@
 * [모바일신분증](https://www.mobileid.go.kr/)-자동차 모바일운전면허증 등록함(2023.10.24)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [실손24](https://www.silson24.or.kr/)-처음으로 나의 실손청구(삼성-DB)함(2025.05.16)
+* [실손24](https://www.silson24.or.kr/)-처음으로(삼성-DB)나의 실손청구함(2025.05.16)
 * [아이비의원](http://www.ibplastic.co.kr/)-2025.05.27.-피부관리.(이마부터-양볼까지)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입함(2022.11.16)
 * [아하사전](http://aha-dic.com/)
