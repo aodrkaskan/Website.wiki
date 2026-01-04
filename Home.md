@@ -66,7 +66,7 @@
 * [kakao](https://www.kakaocorp.com/)
 * [kakao bank](https://www.kakaobank.com/)
 * [kbcard](https://card.kbcard.com/)
-* [kbsec](https://www.kbsec.com/)-H-able은 PC 트레이딩에서 다운로드합니다.
+* [kbsec](https://www.kbsec.com/)-H-able은 PC트레이딩에서 다운로드합니다.
 * [kbstar](https://www.kbstar.com/)
 * [kia](https://update.kia.com/KR/KO/Main)-내비게이션을 업데이트했다(2025.09.21)경제형 5세대ㅣ소프트웨어버전:YD.KOR.SOP.049.241120
 * [klook](https://www.klook.com/ko/)
