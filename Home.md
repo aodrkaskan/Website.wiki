@@ -9,7 +9,7 @@
 * [동양인쇄문구](http://kingpr.inspi.kr/)-봉투 인쇄한것 158매 찾음(2024.10.17)
 * [동행복권](https://dhlottery.co.kr/)
 * [모닝글로리](https://www.mgstore.co.kr/)
-* [모바일신분증](https://www.mobileid.go.kr/)-자동차 모바일운전면허증 등록함(2023.10.24)
+* [모바일신분증](https://www.mobileid.go.kr/)-자동차 모바일 운전면허증 등록함(2023.10.24)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
 * [실손24](https://www.silson24.or.kr/)-처음으로(삼성,DB)나의 실손청구함(2025.05.16)
