@@ -12,12 +12,12 @@
 * [모바일신분증](https://www.mobileid.go.kr/)-자동차 모바일 운전면허증 등록함(2023.10.24)
 * [부동산계산기](https://xn--989a00af8jnslv3dba.com/)
 * [부동산정보통합열람](http://kras.gg.go.kr/)
-* [실손24](https://www.silson24.or.kr/)-처음으로 나의(삼성,DB)실손청구함(2025.05.16)
-* [아이비의원](http://www.ibplastic.co.kr/)-2025.05.27.-피부관리.(이마부터-양볼까지)
+* [실손24](https://www.silson24.or.kr/)-처음으로 나의(삼성,DB)실손 청구함(2025.05.16)
+* [아이비의원](http://www.ibplastic.co.kr/)-피부관리(이마부터-양볼까지)함(2025.05.27)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입함(2022.11.16)
 * [아하사전](http://aha-dic.com/)
-* [안전운전통합민원](https://www.safedriving.or.kr/)-2028.01.01.-2028.12.31.-자동차 운전면허증 적성검사 기간입니다.
-* [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-2025.09.04.-냉장고,김치냉장고 으뜸효율 가전제품 환급 신청함.
+* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 적성검사 기간입니다(2028.01.01-2028.12.31)
+* [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-냉장고,김치냉장고 으뜸효율 가전제품 환급 신청함(2025.09.04)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위확인은: 77224518708W-19770426
