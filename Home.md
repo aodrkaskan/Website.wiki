@@ -16,12 +16,12 @@
 * [아이비의원](http://www.ibplastic.co.kr/)-피부관리(이마부터-양볼까지)함(2025.05.27)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입함(2022.11.16)
 * [아하사전](http://aha-dic.com/)
-* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 다음 적성검사는: 2028.12.31.까지 입니다.
+* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 다음 적성검사는: 2028.12.31. 까지 입니다.
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-냉장고, 김치냉장고 으뜸효율 가전제품 환급 신청함(2025.09.04)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
-* [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위 확인은(77224518708W-19770426)
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은: 2026.01.20.까지 입니다.
+* [자격의모든것](http://www.q-net.or.kr/)-나의 자격증: 77224518708W-19770426 진위 확인은 여기서
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은: 2026.01.20. 까지 입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)-왼쪽에 코로나, 오른쪽에 인플루엔자, 예방주사를 무료로 맞았다(2025.10.22)
