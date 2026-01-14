@@ -21,7 +21,7 @@
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 번호: 77224518708W  최초 등록일: 1977.04.26. 진위 확인은 여기서
-* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은: 2026.01.20. 까지 입니다.
+* [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은: 2028.01.20. 이전까지 입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
 * [질병관리청 ](https://nip.kdca.go.kr/irhp/index.jsp)-왼쪽에 코로나, 오른쪽에 인플루엔자, 예방주사를 무료로 맞았다(2025.10.22)
