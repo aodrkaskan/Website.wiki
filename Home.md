@@ -16,7 +16,7 @@
 * [아이비의원](http://www.ibplastic.co.kr/)-피부관리(이마부터-양볼까지)함(2025.05.27)
 * [아이즈모바일](https://www.eyes.co.kr/main/MN)-SKT 알뜰폰 가입함(2022.11.16)
 * [아하사전](http://aha-dic.com/)
-* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 다음 적성검사는: 2028.12.31. 까지 입니다.
+* [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 다음 적성검사 기간은: 2028.12.31. 이전까지 입니다.
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-냉장고, 김치냉장고 으뜸효율 가전제품 환급 신청함(2025.09.04)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
