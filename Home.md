@@ -77,6 +77,7 @@
 * [LG hellovision](https://www.lghellovision.net/)-인터넷 연결 선하고 무선 랜, 공유기를 교체했다(2025.09.26)
 * [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
+* [misumi](https://kr.misumi-ec.com/)-표준부품류
 * [MSN](https://www.msn.com/ko-kr/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
