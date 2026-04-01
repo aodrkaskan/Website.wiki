@@ -85,7 +85,7 @@
 * [NEXTRADE](https://www.nextrade.co.kr/)-NXT
 * [NH bank](https://banking.nonghyup.com/)
 * [PDF-JPG](https://www.ilovepdf.com/ko)
-* [richcos](http://www.richcos.co.kr/)-짱구
+* [richcos](http://www.richcos.co.kr/)-짱구네
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
 * [samsung life](https://www.samsunglife.com/)-아름다운 준비보험/무배당/ 가입 기간(2011.12.24-2026.12.24)
