@@ -19,6 +19,7 @@
 * [아하사전](http://aha-dic.com/)
 * [안전운전통합민원](https://www.safedriving.or.kr/)-자동차 운전면허증 다음 적성검사 기간은: 2028.12.31. 이전까지 입니다.
 * [으뜸효율가전제품환급사업](https://www.xn--qg2b751axbz09f.kr/kr/home/)-냉장고, 김치냉장고 으뜸효율 가전제품 환급 신청함(2025.09.04)
+* [인제대학교 족보도서관](https://genealogy.inje.ac.kr/reader_responsive/index.php?u=9ED222C3-DFA2-3A08-AC83-4E73129611E7&display=both#page/90)
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
 * [자격의모든것](http://www.q-net.or.kr/)-자격증 진위 확인은 여기서 (나의 자격증/ 최초 등록일: 1977.04.26. 번호: 77224518708W)
