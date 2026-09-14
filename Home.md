@@ -54,7 +54,7 @@
 * [copilot](https://copilot.microsoft.com/)
 * [coupang](https://www.coupang.com/)
 * [danawa](http://www.danawa.com/)
-* [daum](https://www.daum.net/)-AXZ Corp
+* [daum](https://www.daum.net/)-Daum Corp
 * [DB손해보험](https://www.idbins.com/)-프로미라이프 실손의료비보험1804/무배당/ 가입 기간(2018.06.18-2033.06.18)
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [ecount](https://www.ecount.com/kr/)
@@ -76,7 +76,7 @@
 * [kia](https://update.kia.com/KR/KO/Main)-내비게이션을 업데이트했다(2025.09.21)경제형 5세대ㅣ소프트웨어버전: YD.KOR.SOP.049.241120
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
-* [korbit](https://www.korbit.co.kr/trade/?market=btc-krw)-Digital X
+* [korbit](https://www.korbit.co.kr/trade/?market=btc-krw)-Digital X Co
 * [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
 * [LG hellovision](https://www.lghellovision.net/)-인터넷 연결 선하고 무선 랜, 공유기를 교체했다(2025.09.26)
