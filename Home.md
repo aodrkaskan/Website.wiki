@@ -23,7 +23,7 @@
 * [인제대학교 족보도서관](https://genealogy.inje.ac.kr/reader_responsive/index.php?u=9ED222C3-DFA2-3A08-AC83-4E73129611E7&display=both#page/90)-경주이씨대동보(1978-戊午年刊)-평3-177
 * [인터넷등기소](http://www.iros.go.kr/)
 * [인터넷지로](https://www.giro.or.kr/index.giro)
-* [자격의모든것](http://www.q-net.or.kr/)-자격증 진위 확인은 여기서 (나의 자격증/ 최초 등록일: 1977.04.26. 번호: 77224518708W)
+* [자격의모든것](http://www.q-net.or.kr/)-나의 자격증 진위 확인은 여기서 (최초 등록일: 1977.04.26. 번호: 77224518708W)
 * [자동차검사예약](https://www.cyberts.kr/)-K3 자동차 다음 정기(종합)검사 기간은: 2028.01.20. 이전까지 입니다.
 * [전자가족관계등록시스템](https://efamily.scourt.go.kr/)
 * [정부24](https://www.gov.kr/)
