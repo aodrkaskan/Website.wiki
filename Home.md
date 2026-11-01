@@ -90,6 +90,7 @@
 * [melon](https://www.melon.com/)
 * [MiSUMi](https://kr.misumi-ec.com/)-표준부품류
 * [MSN](https://www.msn.com/ko-kr/)
+* [N-pay](https://stock.naver.com/)
 * [nate](https://www.nate.com/)
 * [naver](https://www.naver.com/)
 * [NEXTRADE](https://www.nextrade.co.kr/)-NXT
