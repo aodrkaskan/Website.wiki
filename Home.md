@@ -64,7 +64,7 @@
 * [dreamwiz](https://www1.dreamwiz.com/)
 * [dropbox](https://www.dropbox.com/)
 * [ecount](https://www.ecount.com/kr/)
-* [eVOP](https://evote.ksd.or.kr/)-한국예탁결제원 전자투표 시스템(주주에서 주민등록번호 입력하고 카카오 인증 요청)
+* [eVOP](https://evote.ksd.or.kr/)-한국예탁결제원 전자의결권 플랫폼(주주에서 주민등록번호 입력하고 카카오 인증 요청)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
 * [google](https://www.google.co.kr/)
