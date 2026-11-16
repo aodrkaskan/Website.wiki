@@ -67,7 +67,7 @@
 * [eVOP](https://evote.ksd.or.kr/)-한국예탁결제원 전자의결권 플랫폼(주주에서 주민등록번호 입력하고 카카오 인증 요청)
 * [facebook](https://www.facebook.com/)
 * [github](https://github.com/)
-* [google](https://www.google.co.kr/)
+* [Google](https://www.google.co.kr/)
 * [HANCOM](https://www.hancom.com/)
 * [hidigital](https://www.hidigital.co.kr/)
 * [hipass](https://www.hipass.co.kr/)-하이패스 단말기, 카드 택배로 받아서 등록하고 설치함(2025.10.30)
