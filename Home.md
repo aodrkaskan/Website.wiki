@@ -66,7 +66,7 @@
 * [ecount](https://www.ecount.com/kr/)
 * [eVOP](https://evote.ksd.or.kr/)-한국예탁결제원 전자의결권 플랫폼(주주에서 주민등록번호 입력하고 카카오 인증 요청)
 * [facebook](https://www.facebook.com/)
-* [GitHub](https://github.com/)
+* [GitHub](https://github.com/)-Platform
 * [Google](https://www.google.co.kr/)
 * [HANCOM](https://www.hancom.com/)
 * [hidigital](https://www.hidigital.co.kr/)
