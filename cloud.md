@@ -1,8 +1,8 @@
 * [Aspirin](https://docs.google.com/spreadsheets/d/1d3NVI0sQqx7kxIy8acbbjyghVTk5WzVB4fPyfxNzrkU/edit?usp=sharing)-spreadsheet
 * [briefing](https://docs.google.com/spreadsheets/d/1XEEV8IDtQO-ncyWeJhFNq0-9Qe9H-lt6oz_2TmPsohE/edit?usp=sharing)
+* [CJDCNS](https://drive.google.com/drive/folders/1yNBhjPsEjdM4Mr8_mpUPbOGJ5X0xekb2?usp=sharing)[청춘]-CAMERA
 * [coffee](https://drive.google.com/drive/folders/17ycb7fNVKY-EpbdM8L4dumxwn15YBD0t?usp=sharing)
 * [DBVUDFL](https://www.youtube.com/@dbvudfl/featured)
-* [DBVUDFL](https://1drv.ms/f/c/714B18D1C9DB19C8/IgBjDRV-4llgR6Hx-bL7ehf1ASbIiVldGDPgqc9Ty7VlIpI?e=5pZBdz)[유평리]-CAMERA
 * [Digital X](https://docs.google.com/spreadsheets/d/1WFN_4m8C3WNQPxOOxs-bpBWtsHJqASP-a_ZxvnHgijE/edit?gid=0#gid=0)
 * [DLATJDFLEODKSEHD](https://www.youtube.com/@dlatjdfleodksehd)
 * [document](https://drive.google.com/drive/folders/1V-UGZHKnoz7GV54hMsKvBTbl5C62O73P?usp=sharing)
@@ -21,6 +21,7 @@
 * [MP4](https://drive.google.com/drive/folders/1xlfyS1mG4RWt6G55lTiTBLH0-RTahFuQ?usp=sharing)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
+* [QNCJSFH](https://www.youtube.com/@qncjsfh)
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
 * [rhwp](https://edwardkim.github.io/rhwp/)
