@@ -21,7 +21,6 @@
 * [MP4](https://drive.google.com/drive/folders/1xlfyS1mG4RWt6G55lTiTBLH0-RTahFuQ?usp=sharing)
 * [PDF](https://drive.google.com/drive/folders/1DU6kqTfpfq_k-5eJ5fEkqZL5zx_sQIXk?usp=drive_link)
 * [popular songs](https://docs.google.com/spreadsheets/d/1n_mydJBPPyrbuOlbA99DQr4-C5XWEA6SEw24R3j_pXE/edit?usp=sharing)
-* [QNCJSFH](https://www.youtube.com/@qncjsfh)
 * [QNCJSFH](https://1drv.ms/f/c/3b7571de511c5f24/IgDfPqnxyE3MQrbv7ga2inKlASP2rIySpdgjWodalf4UOKw?e=H1XqVL)[부천로]-CAMERA
 * [QR code](https://drive.google.com/drive/folders/1ZSUvqR1R9jodpzo6PmB7BTqhxJVbwUD1?usp=sharing)
 * [reference](https://docs.google.com/spreadsheets/d/1B6NUb6pW1YShPEpD4zFpEFbfnyQ0eDZx-fzpuq5NZQ8/edit?usp=sharing)
@@ -29,6 +28,7 @@
 * [schedule](https://docs.google.com/spreadsheets/d/1MPI59FchpEBUpqvTKZVdK7IojhRS0bR-VmRXVR1v1x0/edit?usp=sharing
 )
 * [stock](https://drive.google.com/drive/folders/15-sUEZXR26fZqEdRIU27dn24yvbtw2T0)
+* [teknitcoltd](https://www.youtube.com/@teknitcoltd1)
 * [teknitcoltd](https://www.youtube.com/@teknitcoltd/videos)
 * [threads](https://www.threads.com/@teknitcoltd)
 * [TXT](https://drive.google.com/drive/folders/1VJoNpRzRsE_5q5pZ0eJGEW-Un6ktQSbD?usp=sharing)
