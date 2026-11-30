@@ -100,7 +100,7 @@
 * [richcos](http://www.richcos.co.kr/)-짱구네
 * [rosa0189](https://blog.naver.com/rosa0189)
 * [samchully](https://www.samchully.co.kr/main.do)
-* [samsung life](https://www.samsunglife.com/)-간편비밀번호-아름다운 준비보험/무배당/ 가입 기간(2011.12.24-2026.12.24)
+* [samsung life](https://www.samsunglife.com/)
 * [SG digital](http://www.sgdigital.kr/)
 * [shimaseiki](https://www.shimaseiki.co.jp/)
 * [shinhan bank](https://www.shinhan.com/)
