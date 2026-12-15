@@ -83,8 +83,9 @@
 * [kia](https://update.kia.com/KR/KO/Main)-내비게이션을 업데이트했다(2025.09.21)경제형 5세대ㅣ소프트웨어버전: YD.KOR.SOP.049.241120
 * [klook](https://www.klook.com/ko/)
 * [korail](https://www.letskorail.com/)
-* [korean](https://korean.visitkorea.or.kr/)
 * [KOREA EXCHANGE](https://www.krx.co.kr/)-KRX
+* [korean](https://korean.visitkorea.or.kr/)
+* [KT eeumcube](https://ax.kt.com/eeumcube)
 * [LG hellovision](https://www.lghellovision.net/)-인터넷 연결 선하고 무선 랜, 공유기를 교체했다(2025.09.26)
 * [LinkedIn](https://www.linkedin.com/)
 * [melon](https://www.melon.com/)
